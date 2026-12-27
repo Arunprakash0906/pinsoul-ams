@@ -1,0 +1,12 @@
+.staff-container > .ams-app-header,
+.student-container > .ams-app-header {
+  margin-bottom: 0;
+}
+
+.staff-page-title {
+  display: none;
+}
+
+.staff-toolbar {
+  border-top: 3px solid var(--primary);
+}

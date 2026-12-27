@@ -1,0 +1,8 @@
+.student-shell {
+  padding-top: 20px;
+}
+
+.student-card,
+.heartbeat-card {
+  border-top: 3px solid var(--primary);
+}
